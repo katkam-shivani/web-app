@@ -1,0 +1,167 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: 'Poppins', sans-serif;
+  background-color: #f9f9f9;
+  color: #333;
+  line-height: 1.5;
+}
+
+/* Header */
+.header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 2rem;
+  background: #ffffff;
+  border-bottom: 1px solid #ddd;
+  position: sticky;
+  top: 0;
+  z-index: 10;
+}
+
+.logo {
+  font-size: 1.5rem;
+  color: #333;
+  font-weight: 700;
+}
+
+#search {
+  width: 50%;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  font-size: 1rem;
+}
+
+#view-cart {
+  background: #555;
+  color: #fff;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+#view-cart:hover {
+  background: #333;
+}
+
+/* Product Grid */
+.container {
+  max-width: 1200px;
+  margin: 2rem auto;
+  padding: 0 1rem;
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 1.5rem;
+  justify-items: center;
+}
+
+/* Product Card */
+.product-card {
+  width: 100%;
+  max-width: 250px;
+  background: #fff;
+  border-radius: 8px;
+  border: 1px solid #ddd;
+  overflow: hidden;
+  text-align: center;
+  display: flex;
+  flex-direction: column;
+  height: 350px; /* fixed card height */
+  padding-bottom: 1rem; /* space for button */
+}
+
+/* Image Container */
+.image-container {
+  width: 100%;
+  height: 200px; /* fixed image height */
+  overflow: hidden;
+  flex-shrink: 0;
+  background-color: #eee;
+}
+
+.image-container img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+/* Product Info */
+.product-info {
+  flex-grow: 1;
+  padding: 0.8rem 1rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-end; /* pushes button to bottom */
+  align-items: center;
+}
+
+.product-info h3 {
+  font-size: 1rem;
+  color: #333;
+  margin-bottom: 0.5rem;
+  text-align: center;
+}
+
+.price {
+  color: #000;
+  font-weight: 500;
+  margin: 0.5rem 0;
+}
+
+/* Add to Cart Button (minimal) */
+.add-to-cart {
+  background: #333;
+  color: #fff;
+  border: none;
+  width: 100%;
+  border-radius: 5px;
+  cursor: pointer;
+  font-weight: 500;
+  font-size: 0.85rem;
+  transition: background 0.2s;
+}
+
+.add-to-cart:hover {
+  background: #555;
+}
+
+/* Footer */
+.footer {
+  text-align: center;
+  padding: 1.5rem;
+  background: #fff;
+  border-top: 1px solid #ddd;
+  margin-top: 2rem;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+  #search {
+    width: 60%;
+  }
+
+  .logo {
+    font-size: 1.2rem;
+  }
+
+  .product-card {
+    height: 320px;
+  }
+
+  .image-container {
+    height: 180px;
+  }
+}
